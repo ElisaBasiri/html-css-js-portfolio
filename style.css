@@ -36,7 +36,17 @@ nav, .nav-links {
 nav {
     justify-content: space-around;
     align-items: center;
-    height: 17th;
+    height: 17vh;
 }
 
+.nav-links {
+    gap: 2rem;
+    list-style: none;
+    font-size: 1.5rem;
+}
 
+/*a {
+    color: black;
+    text-decoration: none;
+    text-decoration-color: white;
+}*/
