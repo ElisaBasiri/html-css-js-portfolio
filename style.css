@@ -341,11 +341,18 @@ section {
     justify-content: space-around;
 }
 
-article {
+/*article {
     display: flex;
     width: 10rem;
     justify-content: space-around;
     gap: 0.5rem;
+}*/
+
+article {
+    display: flex;
+    align-items: center;     /* آیکون و متن در یک خط وسط‌چین می‌شوند */
+    gap: 0.75rem;            /* فاصله ثابت بین آیکون و متن */
+    width: auto;             /* دیگر عرض را محدود نکن */
 }
 
 article .icon {
