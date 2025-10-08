@@ -259,3 +259,111 @@ section {
 .btn-container {
     gap: 1rem;
 }
+
+/* ABOUT SECTION */
+
+#about {
+    position: relative;
+}
+
+.about-containers {
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.about-details-container {
+    justify-content: center;
+    flex-direction: column;
+}
+
+.about-containers,
+.about-details-container {
+    display: flex;
+}
+
+.about-pic {
+    border-radius: 2rem;
+}
+
+.arrow {
+    position: absolute;
+    right: -5rem;
+    bottom: 2.5rem;
+}
+
+details-container {
+    padding: 1.5rem;
+    flex: 1;
+    background: white;
+    border-radius: 2rem;
+    border: rgb(53, 53, 53) 0.1rem solid;
+    border-color: rgb(163, 163, 163);
+    text-align: center;
+}
+
+.section-container {
+    gap: 4rem;
+    height: 80%;
+}
+
+.section_pic-container {
+    height: 400px;
+    width: 400px;
+    margin: auto 0;
+}
+
+#experience {
+    position: relative;
+    text-align: center;
+    padding: 50px 20px; /* فاصله از بالا و اطراف */
+}
+
+.section__text__p1 {
+    color: rgb(85, 85, 85);
+    font-weight: 600;
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 3rem;
+}
+
+/* کانتینر کلی جزئیات */
+.experience-details-container {
+    display: flex;
+    flex-wrap: wrap; /* اجازه می‌دهد اگر فضا کم بود، ستون‌ها به خط بعد بروند */
+    justify-content: center; /* وسط چین کردن کانتینرها */
+    gap: 3rem; /* فاصله بین ستون‌ها */
+}
+
+/* هر بخش Frontend / Backend */
+.details-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* وسط چین کردن محتوا در هر ستون */
+}
+
+/* عنوان هر بخش */
+.experience-sub-title {
+    color: rgb(85, 85, 85);
+    font-weight: 600;
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
+
+/* لیست مهارت‌ها */
+.article-container {
+    display: flex;
+    flex-direction: column; /* هر مهارت زیر هم قرار گیرد */
+    gap: 1rem;
+}
+
+/* هر آیتم مهارت */
+article {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
