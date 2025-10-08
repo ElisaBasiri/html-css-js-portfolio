@@ -313,40 +313,12 @@ details-container {
     margin: auto 0;
 }
 
+/* Experience Section */
+
 #experience {
     position: relative;
-    text-align: center;
-    padding: 50px 20px; /* فاصله از بالا و اطراف */
 }
 
-.section__text__p1 {
-    color: rgb(85, 85, 85);
-    font-weight: 600;
-    font-size: 1.75rem;
-    margin-bottom: 0.5rem;
-}
-
-.title {
-    font-size: 3rem;
-    margin-bottom: 3rem;
-}
-
-/* کانتینر کلی جزئیات */
-.experience-details-container {
-    display: flex;
-    flex-wrap: wrap; /* اجازه می‌دهد اگر فضا کم بود، ستون‌ها به خط بعد بروند */
-    justify-content: center; /* وسط چین کردن کانتینرها */
-    gap: 3rem; /* فاصله بین ستون‌ها */
-}
-
-/* هر بخش Frontend / Backend */
-.details-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* وسط چین کردن محتوا در هر ستون */
-}
-
-/* عنوان هر بخش */
 .experience-sub-title {
     color: rgb(85, 85, 85);
     font-weight: 600;
@@ -354,16 +326,28 @@ details-container {
     margin-bottom: 2rem;
 }
 
-/* لیست مهارت‌ها */
-.article-container {
+.experience-details-container {
     display: flex;
-    flex-direction: column; /* هر مهارت زیر هم قرار گیرد */
-    gap: 1rem;
+    justify-content: center;
+    flex-direction: column;
 }
 
-/* هر آیتم مهارت */
+.article-container {
+    display: flex;
+    text-align: initial;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 2.5rem;
+    justify-content: space-around;
+}
+
 article {
     display: flex;
-    align-items: center;
+    width: 10rem;
+    justify-content: space-around;
     gap: 0.5rem;
+}
+
+article .icon {
+    cursor: default;
 }
