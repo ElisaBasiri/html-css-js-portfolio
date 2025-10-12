@@ -320,6 +320,13 @@ section {
     text-align: center;
 }
 
+.experience-sub-title {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: rgb(85, 85, 85);
+    margin-bottom: 1.5rem;
+}
+
 .experience-details-container {
     display: flex;
     justify-content: center;
@@ -329,44 +336,23 @@ section {
     margin-top: 2rem;
 }
 
-.details-container {
-    flex: 1 1 300px;
-    padding: 2rem;
-    background: white;
-    border-radius: 2rem;
-    border: 1px solid rgb(163, 163, 163);
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-    text-align: center;
-}
-
-/* بخش عنوان هر ستون */
-.experience-sub-title {
-    font-weight: 600;
-    font-size: 1.5rem;
-    color: rgb(85, 85, 85);
-    margin-bottom: 1.5rem;
-}
-
-/* ظرف اصلی مقاله‌ها */
 .article-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* دو ستون مثل عکس */
-    gap: 1rem 2rem; /* فاصله بین سطرها و ستون‌ها */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem 2rem; 
     justify-items: start;
     text-align: left;
 }
 
-/* هر skill */
 article {
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    align-items: center;     
+    gap: 0.5rem;            
+    width: auto;             
 }
 
 article .icon {
-    height: 20px;
-    width: 20px;
-    flex-shrink: 0;
+    cursor: default;
 }
 
 /* PROJECTS SECTION */
