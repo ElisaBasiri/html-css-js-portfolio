@@ -317,6 +317,7 @@ section {
 
 #experience {
     position: relative;
+    text-align: center;
 }
 
 .experience-sub-title {
@@ -329,16 +330,18 @@ section {
 .experience-details-container {
     display: flex;
     justify-content: center;
-    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
 }
 
 .article-container {
-    display: flex;
-    text-align: initial;
-    flex-wrap: wrap;
-    flex-direction: row;
-    gap: 2.5rem;
-    justify-content: space-around;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 1rem 2rem; 
+    justify-items: start;
+    text-align: left;
 }
 
 article {
